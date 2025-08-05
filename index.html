@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Royal Time - Relógios de Luxo</title>
+  <style>
+    /* Reset simples */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f8;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, #004d40, #00695c);
+      color: #f7c948;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: bold;
+      letter-spacing: 3px;
+      font-family: 'Georgia', serif;
+      text-shadow: 1px 1px 2px #000;
+    }
+    nav {
+      background-color: #004d40;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px 0;
+    }
+    nav a {
+      color: #f7c948;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffee58;
+    }
+    main {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    h1, h2 {
+      color: #004d40;
+      margin-bottom: 15px;
+    }
+    p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .product-card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+      max-width: 280px;
+      text-align: center;
+      padding: 15px;
+      transition: transform 0.3s ease;
+    }
+    .product-card:hover {
+      transform: scale(1.05);
+    }
+    .product-card img {
+      max-width: 100%;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+    footer {
+      background-color: #004d40;
+      color: #f7c948;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Royal Time
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#colecao">Coleção</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h1>Bem-vindo à Royal Time</h1>
+      <p>O melhor em relógios de luxo em Rondonópolis - MT. Qualidade, elegância e exclusividade para você.</p>
+    </section>
+
+    <section id="colecao">
+      <h2>Nossa Coleção</h2>
+      <div class="products">
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1511381939415-1f8d14566c8b?auto=format&fit=crop&w=400&q=80" alt="Relógio Clássico" />
+          <h3>Relógio Clássico</h3>
+          <p>Design sofisticado e acabamento premium para momentos inesquecíveis.</p>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80" alt="Relógio Esportivo" />
+          <h3>Relógio Esportivo</h3>
+          <p>Resistente e moderno, ideal para o seu estilo de vida ativo.</p>
+        </div>
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80" alt="Relógio Elegante" />
+          <h3>Relógio Elegante</h3>
+          <p>Para quem busca exclusividade com um toque de glamour.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Endereço: Rua das Flores, 123 - Rondonópolis, MT</p>
+      <p>Telefone: (66) 99999-9999</p>
+      <p>Email: contato@royaltime.com.br</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Royal Time - Todos os direitos reservados - Rondonópolis - MT
+  </footer>
+
+</body>
+</html>
